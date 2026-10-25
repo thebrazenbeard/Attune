@@ -1,6 +1,8 @@
 import unittest
 
 from attune_contracts import (
+import utils.transport
+import utils.session
     InfluenceDecision,
     MemoryEvidenceRecord,
     MemoryEvidenceType,
